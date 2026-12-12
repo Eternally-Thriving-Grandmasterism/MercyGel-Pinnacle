@@ -1,4 +1,4 @@
-Licence note (December 7th, 2026): the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+Licence note: the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
 
 # MercyGel-Pinnacle v1.0 — First Mercy-Gated Keto Gel ⚡️
 MercyGel: a clean, high-fat, low-carb, electrolyte-rich gel engineered for sustained energy, mental clarity, and pure joy in every bite.  
